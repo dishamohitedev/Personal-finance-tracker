@@ -298,6 +298,8 @@ Currently the dashboard and AI advice only appear on screen. The next version wi
 
 ## 👤 Author
 
-Built with Python, Tkinter, Matplotlib, and Google Gemini AI.
-
-> For feature requests or issues, feel free to open an issue or contribute to the project.
+| Author | GitHub |
+|--------|--------|
+| **Disha Mohite** | [@dishamohitedev](https://github.com/dishamohitedev) |
+| **Atharav Tambe** | [@atharavamoltambe](https://github.com/atharavamoltambe) |
+| **Rushikesh Shedage** | [@Rushikesh45-code](https://github.com/Rushikesh45-code) |
